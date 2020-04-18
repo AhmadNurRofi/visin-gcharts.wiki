@@ -1,4 +1,4 @@
-**Visualisasi Informasi**
+### **Visualisasi Informasi**
 
 Visualisasi data merupakan representasi visual dan teknik interaksi dengan memanfaatkan indera penglihatan manusia yang diolah dalam pikiran sehingga memungkinkan pengguna dapat melihat, menjelajahi, dan memahami sejumlah besar informasi sekaligus.Visualisasi informasi membantu pengguna untuk memperoleh pengetahuan melalui berbagai macam variabel data yang disajikan dalam bentuk grafis.
 
@@ -10,7 +10,7 @@ Framework yang digunakan pada visualisasi data ini adalah:
 2. Uikit v3.4.0 (UI Framework)
 3. Google Charts (Visualization Framework)
 
-**Instalasi Codeigniter**
+### **Instalasi Codeigniter**
 
 Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) yang dapat digunakan oleh pengembang dalam membangun aplikasi berbasis server menggunakan bahasa PHP. Codeigniter dapat diperoleh dengan cara mengunduh di website resminya. Instalasi codeigniter dilakukan dengan cara:
 
@@ -22,7 +22,7 @@ Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) y
 
 
 
-**Instalasi Uikit**
+### **Instalasi Uikit**
 
 Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membuat elemen-elemen desain seperti card dan layout. Uikit menyediakan file CSS dan Javascript yang dapat kita integrasikan pada project Codeigniter. Berikut ini adalah langkah untuk mengintegrasikan Uikit kedalam Codeigniter:
 
@@ -44,3 +44,22 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 7. Kemudian buka localhost/visin-gcharts hasilnya akan seperti dibawah ini
 ![visin-gcharts_6](https://user-images.githubusercontent.com/62318730/79582680-48358a80-80f6-11ea-854a-2f15c944557a.png)
+
+### **Instalasi Google Charts**
+
+1. Import librari Javascript google charts pada elemen head di file views visin.php
+![visin-gcharts_7](https://user-images.githubusercontent.com/62318730/79584237-5684a600-80f8-11ea-908e-a9eb1231feca.png)
+
+2. Buat sample grafik berikut ini untuk memeriksa apakah librari sudah berhasil diintegrasikan kedalam Codeigniter.
+![visin-gcharts_8](https://user-images.githubusercontent.com/62318730/79584500-b2e7c580-80f8-11ea-8367-8b8bd1a8d9de.png)
+
+3. Buka localhost/visin-gcharts dan hasilnya akan seperti dibawah ini
+![visin-gcharts_9](https://user-images.githubusercontent.com/62318730/79584451-9cda0500-80f8-11ea-996b-c5c8cd32fd0c.png)
+
+### **Menyiapkan Data dalam File JSON**
+* Mengunduh data json dari [repository github](https://github.com/faridsurya/dataset) dan meletakan file tersebut pada project CI visin-gcharts/assets
+
+### **Membaca File JSON**
+
+1. Update file application/controllers/Visin.php menjadi seperti berikut ini:
+
