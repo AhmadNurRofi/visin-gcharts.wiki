@@ -62,4 +62,22 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 ### **Membaca File JSON**
 
 1. Update file application/controllers/Visin.php menjadi seperti berikut ini:
+![visin-gcharts_10](https://user-images.githubusercontent.com/62318730/79867917-50007200-8409-11ea-86e4-5430f2d8d162.png)
 
+2. Untuk sementara kode $this->load->view('visin'); dinonaktifkan terlebih dahulu untuk memeriksa apakah file json sudah berhasil dibaca. Pembacaan file json tersebut menggunakan fungsi file_get_contens(). Buka browser utuk memastikan file berhasil terbaca.
+![visin-gcharts_12](https://user-images.githubusercontent.com/62318730/79868044-876f1e80-8409-11ea-8117-f68b9ade9186.png)
+
+### **Menentukan Layout Visualisasi**
+
+1. Layout visualisasi kita susun berdasarkan problem statemen yang sudah dibuat. Studi kasus ini menggunakan 5 problem statement sehingga akan menghasilkan 5 grafik visualisasi. Kita akan menentukan 5 grafik tersebut dalam layout berikut:
+![visin-gcharts_13](https://user-images.githubusercontent.com/62318730/79868586-4e837980-840a-11ea-921f-45aeb1be5781.png)
+
+2. Update file visin.php pada folder view
+![visin-gcharts_14](https://user-images.githubusercontent.com/62318730/79868655-6824c100-840a-11ea-80a1-85ceacadbcfd.png)
+
+### **Visualisasi**
+
+1. Jika format data sudah sesuai maka selanjutnya adalah memvisualkan data menggunakan Google Charts. Pertama, pastikan kode pada file controllers/Visin.php adalah seperti berikut:
+![visin-gcharts_15](https://user-images.githubusercontent.com/62318730/79868894-cd78b200-840a-11ea-8fe9-a81c01f2b0ef.png)
+
+2. Selanjutnya update kode Javascript yang ada pada file view/visin.php menjadi seperti berikut ini:
