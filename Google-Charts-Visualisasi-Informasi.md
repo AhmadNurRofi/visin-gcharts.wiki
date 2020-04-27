@@ -90,3 +90,37 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 
 1. Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
 ![visin-gcharts_18](https://user-images.githubusercontent.com/62318730/80366935-5765c680-88b4-11ea-8652-974f8fccd3bc.png)
+   kemudian edit bagian function index
+![visin-gcharts_19](https://user-images.githubusercontent.com/62318730/80367167-cf33f100-88b4-11ea-9c27-b864ae3a5eb3.png)
+
+2. Update juga file view/visin.php menjadi seperti kode berikut:
+![visin-gcharts_20](https://user-images.githubusercontent.com/62318730/80367468-5e410900-88b5-11ea-8d89-9a02cd79e1fe.png)
+
+3. Hasilnya akan seperti dibawah ini
+![visin-gcharts_21](https://user-images.githubusercontent.com/62318730/80367615-9f391d80-88b5-11ea-934b-4ddb9cc6acdb.png)
+
+### **Data Penjualan Berdasarkan Produk**
+
+1. Update file controllers/Visin.php
+![visin-gcharts_22](https://user-images.githubusercontent.com/62318730/80367754-d4de0680-88b5-11ea-8885-3cb2312d509b.png)
+kemudian edit bagian function index
+![visin-gcharts_23](https://user-images.githubusercontent.com/62318730/80367898-0f47a380-88b6-11ea-9908-68b66740e7f7.png)
+
+2. Update file views/visin.php
+![visin-gcharts_24](https://user-images.githubusercontent.com/62318730/80368024-43bb5f80-88b6-11ea-8f32-ba86e29c193d.png)
+
+3. Maka hasilnya akan seperti gambar dibawah ini
+![visin-gcharts_25](https://user-images.githubusercontent.com/62318730/80368218-8f6e0900-88b6-11ea-92ad-54b56d7fe8c3.png)
+
+### **Data Penjualan Berdasarkan Bulan di Tahun Tertentu**
+
+1. Update file controllers/Visin.php:
+![visin-gcharts_26](https://user-images.githubusercontent.com/62318730/80368364-d0feb400-88b6-11ea-8627-b531f24d5e4e.png)
+   kemudian edit bagian function index
+![visin-gcharts_27 1](https://user-images.githubusercontent.com/62318730/80368820-89c4f300-88b7-11ea-9b72-b5cdaa5dfc22.png)
+
+2. Selanjutnya, update juga file views/visin.php:
+![visin-gcharts_27](https://user-images.githubusercontent.com/62318730/80368625-36eb3b80-88b7-11ea-8649-6c7463dcf78c.png)
+
+3. Maka hasilnya akan seperti dibawah ini
+![visin-gcharts_28](https://user-images.githubusercontent.com/62318730/80368913-a6612b00-88b7-11ea-967b-25c60bf843be.png)
