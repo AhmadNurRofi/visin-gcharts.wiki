@@ -81,3 +81,12 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 ![visin-gcharts_15](https://user-images.githubusercontent.com/62318730/79868894-cd78b200-840a-11ea-8fe9-a81c01f2b0ef.png)
 
 2. Selanjutnya update kode Javascript yang ada pada file view/visin.php menjadi seperti berikut ini:
+![visin-gcharts_16](https://user-images.githubusercontent.com/62318730/80366400-68620800-88b3-11ea-88f1-d1f23da674d3.png)
+
+3. Jalankan browser maka akan terlihat tampilan seperti berikut:
+![visin-gcharts_17](https://user-images.githubusercontent.com/62318730/80366818-1b326600-88b4-11ea-9dfb-c317e8ef6988.png)
+
+### **Data Penjualan Berdasarkan Sales**
+
+1. Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
+![visin-gcharts_18](https://user-images.githubusercontent.com/62318730/80366935-5765c680-88b4-11ea-8652-974f8fccd3bc.png)
